@@ -1,0 +1,7 @@
+{
+  "tool_name": "Bash",
+  "tool_input_preview": "{\"command\":\"ADB=\\\"/c/Users/USER/AppData/Local/Android/Sdk/platform-tools/adb.exe\\\"\\n\\\"$ADB\\\" install \\\"D:/01_LJH_PJT/0006_Bot_mobile/EntCroApp/app/build/outputs/apk/debug/app-arm64-v8a-debug.apk\\\" 2>&...",
+  "error": "Exit code 1\n* daemon still not running\r\nadb.exe: cannot connect to daemon at tcp:5037: cannot connect to 127.0.0.1:5037: 연결된 구성원으로부터 응답이 없어 연결하지 못했거나, 호스트로부터 응답이 없어 연결이 끊어졌습니다. (10060)",
+  "timestamp": "2026-03-08T11:46:40.173Z",
+  "retry_count": 1
+}

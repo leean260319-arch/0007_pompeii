@@ -1,0 +1,10 @@
+{"t":0,"agent":"a7fcda0","agent_type":"Explore","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"a7fcda0","agent_type":"Explore","event":"agent_stop","success":true,"duration_ms":71486}
+{"t":0,"agent":"ac34edf","agent_type":"executor","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"a0a9360","agent_type":"executor","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"a3e0cd2","agent_type":"executor","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"a8d4724","agent_type":"executor","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"a0a9360","agent_type":"executor","event":"agent_stop","success":true,"duration_ms":73375}
+{"t":0,"agent":"a8d4724","agent_type":"executor","event":"agent_stop","success":true,"duration_ms":108627}
+{"t":0,"agent":"a3e0cd2","agent_type":"executor","event":"agent_stop","success":true,"duration_ms":265063}
+{"t":0,"agent":"ac34edf","agent_type":"executor","event":"agent_stop","success":true,"duration_ms":361941}

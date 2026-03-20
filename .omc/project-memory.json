@@ -1,0 +1,475 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1772921562739,
+  "projectRoot": "D:\\01_LJH_PJT\\0006_Bot_mobile",
+  "techStack": {
+    "languages": [
+      {
+        "name": "Python",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "pyproject.toml"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "pytest",
+        "version": null,
+        "category": "testing"
+      }
+    ],
+    "packageManager": "npm",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": "pytest",
+    "lintCommand": "ruff check",
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": "snake_case",
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "src",
+      "tests"
+    ],
+    "gitBranches": {
+      "defaultBranch": "main",
+      "branchingStrategy": null
+    }
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "data": {
+      "path": "data",
+      "purpose": "Data files",
+      "fileCount": 0,
+      "lastAccessed": 1772921562660,
+      "keyFiles": []
+    },
+    "data01_sample": {
+      "path": "data01_sample",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1772921562660,
+      "keyFiles": []
+    },
+    "dataoutput": {
+      "path": "dataoutput",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1772921562661,
+      "keyFiles": []
+    },
+    "doc": {
+      "path": "doc",
+      "purpose": null,
+      "fileCount": 20,
+      "lastAccessed": 1772921562662,
+      "keyFiles": [
+        "d0001_prd.md",
+        "d0002_plan.md",
+        "d0003_design.md",
+        "d0003_test.md",
+        "d0004_todo.md"
+      ]
+    },
+    "EntCroApp": {
+      "path": "EntCroApp",
+      "purpose": null,
+      "fileCount": 9,
+      "lastAccessed": 1772921562663,
+      "keyFiles": [
+        "build.gradle.kts",
+        "build_debug.bat",
+        "build_debug.ps1",
+        "build_output.txt",
+        "gradle.properties"
+      ]
+    },
+    "src": {
+      "path": "src",
+      "purpose": "Source code",
+      "fileCount": 3,
+      "lastAccessed": 1772921562663,
+      "keyFiles": [
+        "convert_images.py",
+        "process_food_info.py",
+        "test_ocr.py"
+      ]
+    },
+    "tests": {
+      "path": "tests",
+      "purpose": "Test files",
+      "fileCount": 3,
+      "lastAccessed": 1772921562663,
+      "keyFiles": [
+        "conftest.py",
+        "test_page_import.py",
+        "__init__.py"
+      ]
+    },
+    "tmp": {
+      "path": "tmp",
+      "purpose": null,
+      "fileCount": 205,
+      "lastAccessed": 1772921562664,
+      "keyFiles": [
+        "acc_dump.txt",
+        "acc_dump2.txt",
+        "add_version_cmd.py",
+        "after_play.png",
+        "app1.png"
+      ]
+    },
+    "ui": {
+      "path": "ui",
+      "purpose": null,
+      "fileCount": 7,
+      "lastAccessed": 1772921562664,
+      "keyFiles": [
+        "0001_Entcro_ui",
+        "app_icon_image_01.png",
+        "image-1.png",
+        "image-2.png",
+        "image-3.png"
+      ]
+    },
+    "v": {
+      "path": "v",
+      "purpose": null,
+      "fileCount": 33,
+      "lastAccessed": 1772921562665,
+      "keyFiles": [
+        "oaisaddtodo.md",
+        "oaisbatch.md",
+        "oaisbook.md",
+        "oaischeck.md",
+        "oaiscommand.md"
+      ]
+    },
+    "EntCroApp\\app": {
+      "path": "EntCroApp\\app",
+      "purpose": "Application code",
+      "fileCount": 2,
+      "lastAccessed": 1772921562666,
+      "keyFiles": [
+        "build.gradle.kts",
+        "proguard-rules.pro"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d12000\\screen\\d12000_BlockEditorScreen.kt",
+      "accessCount": 29,
+      "lastAccessed": 1772970011032,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d12000\\screen\\d12000_DashboardScreen.kt",
+      "accessCount": 21,
+      "lastAccessed": 1772970289675,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d10000\\d10000_MainActivity.kt",
+      "accessCount": 17,
+      "lastAccessed": 1772943342532,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d12000\\overlay\\d12000_FloatingOverlay.kt",
+      "accessCount": 16,
+      "lastAccessed": 1772969285282,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main",
+      "accessCount": 14,
+      "lastAccessed": 1772940153597,
+      "type": "directory"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d12000\\screen\\d12000_SettingsScreen.kt",
+      "accessCount": 14,
+      "lastAccessed": 1772970093320,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d12000\\screen\\d12000_OnboardingScreen.kt",
+      "accessCount": 14,
+      "lastAccessed": 1772970201311,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d12000\\d12000_MacroViewModel.kt",
+      "accessCount": 12,
+      "lastAccessed": 1772943510721,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d11000\\d11000_TemplateCaptureOverlay.kt",
+      "accessCount": 11,
+      "lastAccessed": 1772943337551,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d11000\\engine\\d11000_MacroEngine.kt",
+      "accessCount": 11,
+      "lastAccessed": 1772943528314,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d13000\\d13000_MacroRepository.kt",
+      "accessCount": 8,
+      "lastAccessed": 1772943307245,
+      "type": "file"
+    },
+    {
+      "path": "",
+      "accessCount": 8,
+      "lastAccessed": 1772943345429,
+      "type": "directory"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d11000\\d11000_FloatingOverlayService.kt",
+      "accessCount": 7,
+      "lastAccessed": 1772960441637,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d15000\\image\\d15000_TemplateManager.kt",
+      "accessCount": 7,
+      "lastAccessed": 1772960492527,
+      "type": "file"
+    },
+    {
+      "path": "doc\\d0002_plan.md",
+      "accessCount": 7,
+      "lastAccessed": 1772962961119,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d12000\\d12000_Navigation.kt",
+      "accessCount": 7,
+      "lastAccessed": 1772969285624,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\AndroidManifest.xml",
+      "accessCount": 7,
+      "lastAccessed": 1772970342520,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d16000\\ai\\d16000_GeminiAnalyzer.kt",
+      "accessCount": 6,
+      "lastAccessed": 1772960457162,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app",
+      "accessCount": 5,
+      "lastAccessed": 1772943076432,
+      "type": "directory"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d13000\\d13000_MacroEntity.kt",
+      "accessCount": 5,
+      "lastAccessed": 1772943304745,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d13000\\d13000_Database.kt",
+      "accessCount": 5,
+      "lastAccessed": 1772943331248,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d12000\\theme\\d12000_Theme.kt",
+      "accessCount": 5,
+      "lastAccessed": 1772969285405,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d11000\\d11000_AccessibilityService.kt",
+      "accessCount": 4,
+      "lastAccessed": 1772943291570,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d15000\\image\\d15000_MediaProjectionCapture.kt",
+      "accessCount": 4,
+      "lastAccessed": 1772943312008,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d11000\\d11000_TouchRecordOverlay.kt",
+      "accessCount": 4,
+      "lastAccessed": 1772943326936,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d13000\\d13000_DatabaseModule.kt",
+      "accessCount": 4,
+      "lastAccessed": 1772943352126,
+      "type": "file"
+    },
+    {
+      "path": "doc\\d0004_todo.md",
+      "accessCount": 4,
+      "lastAccessed": 1772962994392,
+      "type": "file"
+    },
+    {
+      "path": "doc\\d0010_history.md",
+      "accessCount": 4,
+      "lastAccessed": 1772963019239,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\res\\values\\strings.xml",
+      "accessCount": 4,
+      "lastAccessed": 1772969289944,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\res\\drawable\\ic_launcher_foreground.xml",
+      "accessCount": 3,
+      "lastAccessed": 1772928981869,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\res\\drawable\\ic_launcher_background.xml",
+      "accessCount": 3,
+      "lastAccessed": 1772928982176,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d12000\\theme\\d12000_AdaptiveLayout.kt",
+      "accessCount": 3,
+      "lastAccessed": 1772940128601,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d10000\\d10000_Application.kt",
+      "accessCount": 3,
+      "lastAccessed": 1772943282519,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d13000\\d13000_MacroDao.kt",
+      "accessCount": 3,
+      "lastAccessed": 1772943294119,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d15000\\image\\d15000_ImageTracker.kt",
+      "accessCount": 3,
+      "lastAccessed": 1772943296239,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\res\\values\\themes.xml",
+      "accessCount": 3,
+      "lastAccessed": 1772969290458,
+      "type": "file"
+    },
+    {
+      "path": "doc\\d0001_prd.md",
+      "accessCount": 2,
+      "lastAccessed": 1772928125976,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\res\\mipmap-xxxhdpi\\ic_launcher.png",
+      "accessCount": 2,
+      "lastAccessed": 1772939368282,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d15000\\image\\d15000_DeviceProfile.kt",
+      "accessCount": 2,
+      "lastAccessed": 1772943319352,
+      "type": "file"
+    },
+    {
+      "path": "v\\guide\\common_guide.md",
+      "accessCount": 2,
+      "lastAccessed": 1772968983119,
+      "type": "file"
+    },
+    {
+      "path": "v\\oaisstart.md",
+      "accessCount": 2,
+      "lastAccessed": 1772968983246,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\res\\values\\colors.xml",
+      "accessCount": 2,
+      "lastAccessed": 1772969289725,
+      "type": "file"
+    },
+    {
+      "path": "v\\oaisdev.md",
+      "accessCount": 1,
+      "lastAccessed": 1772922301874,
+      "type": "file"
+    },
+    {
+      "path": "ui\\app_icon_image_01.png",
+      "accessCount": 1,
+      "lastAccessed": 1772922307240,
+      "type": "file"
+    },
+    {
+      "path": "ui\\images\\generated-1772896038234.png",
+      "accessCount": 1,
+      "lastAccessed": 1772922307471,
+      "type": "file"
+    },
+    {
+      "path": "tmp\\patch_dashboard.py",
+      "accessCount": 1,
+      "lastAccessed": 1772924167874,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\res\\mipmap-anydpi-v26\\ic_launcher.xml",
+      "accessCount": 1,
+      "lastAccessed": 1772928981459,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\res\\drawable\\ic_launcher_entcro.png",
+      "accessCount": 1,
+      "lastAccessed": 1772928983901,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d12000\\screen\\d12000_CoordinateEditorScreen.kt",
+      "accessCount": 1,
+      "lastAccessed": 1772940118400,
+      "type": "file"
+    },
+    {
+      "path": "EntCroApp\\app\\src\\main\\java\\com\\entcro\\app\\d12000\\overlay\\d12000_ServiceStatusPanel.kt",
+      "accessCount": 1,
+      "lastAccessed": 1772940127497,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}
